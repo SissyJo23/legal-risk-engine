@@ -142,7 +142,7 @@ legal-risk-engine/
 
 ## 🔗 Related Resources
 
-- **Enterprise Policy Gate:** [Envictica Circuit_Breaker](https://github.com/sissyjo23/circuit-breaker)
+- **Enterprise Policy Gate:** [Envictica circuit-breaker](https://github.com/sissyjo23/circuit-breaker)
 - **Live Platform & Console:** [https://api.envictica.com/](https://api.envictica.com/)
 - **Documentation & Benchmarks:** [Envictica Docs Portal](https://sissyjo23.github.io)
 
