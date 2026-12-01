@@ -3,11 +3,11 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Runtime: Node.js](https://img.shields.io/badge/Runtime-Node.js%2018%2B-green.svg)](https://nodejs.org/)
 [![Docker Ready](https://img.shields.io/badge/Deployment-Docker%20Air--Gapped-blue.svg)](Dockerfile)
-[![Policy Firewall](https://img.shields.io/badge/Fiduciary%20Gate-Circuit%20Breaker-crimson.svg)](https://github.com/sissyjo23/Circuit_Breaker)
+[![Policy Firewall](https://img.shields.io/badge/Fiduciary%20Gate-Circuit%20Breaker-crimson.svg)](https://github.com/sissyjo23/circuit-breaker)
 [![Documentation](https://img.shields.io/badge/Docs-api.envictica.com-00f5d4.svg)](https://api.envictica.com/)
 
 > **A zero-dependency, air-gapped developer runtime for assessing legal AI risk, verifying citations, and calculating statutory exposure.**  
-> Native policy orchestration and sub-3.2ms fail-closed protection are powered by the [`Circuit_Breaker`](https://github.com/sissyjo23/Circuit_Breaker) enterprise policy gate.
+> Native policy orchestration and sub-3.2ms fail-closed protection are powered by the [`circuit-breaker`](https://github.com/sissyjo23/circuit-breaker) enterprise policy gate.
 
 ---
 
@@ -29,7 +29,7 @@ Envictica decouples runtime risk evaluation from enterprise policy enforcement v
                                │
                                ▼
         ┌──────────────────────────────────────────────┐
-        │   Circuit_Breaker (Enterprise Policy Gate)   │
+        │   circuit-breaker (Enterprise Policy Gate)   │
         │   ────────────────────────────────────────── │
         │   • < 3.2ms Deterministic Execution Firewall │
         │   • Zero-Knowledge PII Boundary Protection   │
@@ -52,7 +52,7 @@ Envictica decouples runtime risk evaluation from enterprise policy enforcement v
 | Component | Repository | Role | Access Model |
 | :--- | :--- | :--- | :--- |
 | **Legal Risk Engine** | [`legal-risk-engine`](https://github.com/sissyjo23/legal-risk-engine) | **Open-Core Runtime Wedge:** Standalone local risk assessment, citation scoring, and deadline verification. | Open Source (Apache 2.0) |
-| **Circuit Breaker** | [`Circuit_Breaker`](https://github.com/sissyjo23/Circuit_Breaker) | **Enterprise Policy Firewall:** Microsecond (<3.2ms) fail-closed execution halt, hash-chained audit ledger, and PII egress boundary. | Enterprise Monorepo |
+| **Circuit Breaker** | [`circuit-breaker`](https://github.com/sissyjo23/circuit-breaker) | **Enterprise Policy Firewall:** Microsecond (<3.2ms) fail-closed execution halt, hash-chained audit ledger, and PII egress boundary. | Enterprise Monorepo |
 | **Control Plane** | [`sissyjo23.github.io`](https://sissyjo23.github.io) | **Enterprise Admin Console:** Real-time firm telemetry, audit log verification, and policy administration. | SaaS / On-Prem |
 
 ---
@@ -85,7 +85,7 @@ npm start
 
 ### 3. Integrated Enterprise Pipeline with Circuit Breaker
 
-Pair `legal-risk-engine` with [`Circuit_Breaker`](https://github.com/sissyjo23/Circuit_Breaker) to enforce hard enterprise stop thresholds:
+Pair `legal-risk-engine` with [`Circuit_Breaker`](https://github.com/sissyjo23/circuit-breaker) to enforce hard enterprise stop thresholds:
 
 ```typescript
 import { evaluateLegalRisk } from './src/engine';
@@ -142,7 +142,7 @@ legal-risk-engine/
 
 ## 🔗 Related Resources
 
-- **Enterprise Policy Gate:** [Envictica Circuit_Breaker](https://github.com/sissyjo23/Circuit_Breaker)
+- **Enterprise Policy Gate:** [Envictica Circuit_Breaker](https://github.com/sissyjo23/circuit-breaker)
 - **Live Platform & Console:** [https://api.envictica.com/](https://api.envictica.com/)
 - **Documentation & Benchmarks:** [Envictica Docs Portal](https://sissyjo23.github.io)
 
