@@ -85,7 +85,7 @@ npm start
 
 ### 3. Integrated Enterprise Pipeline with Circuit Breaker
 
-Pair `legal-risk-engine` with [`Circuit_Breaker`](https://github.com/sissyjo23/circuit-breaker) to enforce hard enterprise stop thresholds:
+Pair `legal-risk-engine` with [`circuit-breaker`](https://github.com/sissyjo23/circuit-breaker) to enforce hard enterprise stop thresholds:
 
 ```typescript
 import { evaluateLegalRisk } from './src/engine';
